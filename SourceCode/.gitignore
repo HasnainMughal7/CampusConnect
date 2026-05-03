@@ -1,0 +1,26 @@
+# Node
+backend/node_modules/
+backend/.env
+backend/.env.local
+
+# Qt build folders
+frontend/build/
+frontend/.qtc_clangd/
+frontend/.qt/
+frontend/CMakeUserPresets.json
+frontend/*.user
+frontend/*.user.*
+
+# Release output
+../ReleaseBuild/
+release/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
